@@ -1,0 +1,9 @@
+{
+    "test_loss": 1.166631817817688,
+    "test_f1_weighted": 0.6310125759582166,
+    "test_f1_micro": 0.6398467432950191,
+    "test_f1_macro": 0.45818569573286927,
+    "test_runtime": 5.4321,
+    "test_samples_per_second": 480.474,
+    "test_steps_per_second": 15.095
+}

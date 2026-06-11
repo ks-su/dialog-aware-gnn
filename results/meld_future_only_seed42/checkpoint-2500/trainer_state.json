@@ -1,0 +1,84 @@
+{
+  "best_metric": 0.5890592541121727,
+  "best_model_checkpoint": "./results/meld_future_only_seed42/checkpoint-1875",
+  "epoch": 4.0,
+  "global_step": 2500,
+  "is_hyper_param_search": false,
+  "is_local_process_zero": true,
+  "is_world_process_zero": true,
+  "log_history": [
+    {
+      "epoch": 1.0,
+      "learning_rate": 2.3719290572739444e-06,
+      "loss": 1.7095,
+      "step": 625
+    },
+    {
+      "epoch": 1.0,
+      "eval_f1_macro": 0.10917910279784815,
+      "eval_f1_micro": 0.436429215509468,
+      "eval_f1_weighted": 0.28401301591127,
+      "eval_loss": 1.5563077926635742,
+      "eval_runtime": 2.1398,
+      "eval_samples_per_second": 518.282,
+      "eval_steps_per_second": 16.357,
+      "step": 625
+    },
+    {
+      "epoch": 2.0,
+      "learning_rate": 4.751484896082531e-06,
+      "loss": 1.2524,
+      "step": 1250
+    },
+    {
+      "epoch": 2.0,
+      "eval_f1_macro": 0.35217725091237373,
+      "eval_f1_micro": 0.5987376014427412,
+      "eval_f1_weighted": 0.5491497266947021,
+      "eval_loss": 1.2178051471710205,
+      "eval_runtime": 2.1751,
+      "eval_samples_per_second": 509.853,
+      "eval_steps_per_second": 16.091,
+      "step": 1250
+    },
+    {
+      "epoch": 3.0,
+      "learning_rate": 7.134854125658441e-06,
+      "loss": 1.0734,
+      "step": 1875
+    },
+    {
+      "epoch": 3.0,
+      "eval_f1_macro": 0.39014682435169606,
+      "eval_f1_micro": 0.6158701532912534,
+      "eval_f1_weighted": 0.5890592541121727,
+      "eval_loss": 1.1211040019989014,
+      "eval_runtime": 2.178,
+      "eval_samples_per_second": 509.173,
+      "eval_steps_per_second": 16.069,
+      "step": 1875
+    },
+    {
+      "epoch": 4.0,
+      "learning_rate": 6.55807877210107e-06,
+      "loss": 0.9763,
+      "step": 2500
+    },
+    {
+      "epoch": 4.0,
+      "eval_f1_macro": 0.3950470241475131,
+      "eval_f1_micro": 0.6185752930568079,
+      "eval_f1_weighted": 0.5803862422975871,
+      "eval_loss": 1.1520564556121826,
+      "eval_runtime": 2.198,
+      "eval_samples_per_second": 504.545,
+      "eval_steps_per_second": 15.923,
+      "step": 2500
+    }
+  ],
+  "max_steps": 9375,
+  "num_train_epochs": 15,
+  "total_flos": 4680069823458600.0,
+  "trial_name": null,
+  "trial_params": null
+}

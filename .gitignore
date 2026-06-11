@@ -1,0 +1,18 @@
+# Virtual environment
+venv/
+.venv/
+env/
+
+# Model files (large)
+*.pt
+*.pth
+*.bin
+*.pkl
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Logs and data
+*.log
+data/

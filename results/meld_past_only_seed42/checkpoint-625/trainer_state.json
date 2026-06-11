@@ -1,0 +1,33 @@
+{
+  "best_metric": 0.5172620187382532,
+  "best_model_checkpoint": "./results/meld_past_only_seed42/checkpoint-625",
+  "epoch": 1.0,
+  "global_step": 625,
+  "is_hyper_param_search": false,
+  "is_local_process_zero": true,
+  "is_world_process_zero": true,
+  "log_history": [
+    {
+      "epoch": 1.0,
+      "learning_rate": 5.783750525694573e-06,
+      "loss": 1.5844,
+      "step": 625
+    },
+    {
+      "epoch": 1.0,
+      "eval_f1_macro": 0.3098953473684838,
+      "eval_f1_micro": 0.5779981965734896,
+      "eval_f1_weighted": 0.5172620187382532,
+      "eval_loss": 1.2593414783477783,
+      "eval_runtime": 2.1788,
+      "eval_samples_per_second": 508.992,
+      "eval_steps_per_second": 16.064,
+      "step": 625
+    }
+  ],
+  "max_steps": 9375,
+  "num_train_epochs": 15,
+  "total_flos": 1177890071494800.0,
+  "trial_name": null,
+  "trial_params": null
+}
